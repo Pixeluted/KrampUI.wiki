@@ -78,6 +78,7 @@ I recommend saving it on desktop since its going to be easier to work with.
 
 Now that we have the download version here, we will extract it to a normal folder with 7zip or winrar (doesnt matter which one)
 And you will end up with this folder
+
 ![image](https://github.com/Pixeluted/KrampUI/assets/78791776/cc205097-1262-4327-8b8a-087b93b3e20d)
 
 You can now delete the .zip file since it's going to be useless.
