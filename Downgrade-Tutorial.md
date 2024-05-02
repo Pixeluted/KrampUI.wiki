@@ -76,7 +76,7 @@ Once you click download, you will need to wait for it download and once it is do
 I recommend saving it on desktop since its going to be easier to work with.
 ![image](https://github.com/Pixeluted/KrampUI/assets/78791776/c28af797-1678-40d9-ac6c-f2167c24b186)
 
-Now that we have the download version here, we will extract it to a normal folder with 7zip or winrar (doesnt matter which one)
+Now that we have the downloaded version here, we will extract it to a normal folder with 7zip or winrar (doesnt matter which one)
 And you will end up with this folder
 
 ![image](https://github.com/Pixeluted/KrampUI/assets/78791776/cc205097-1262-4327-8b8a-087b93b3e20d)
