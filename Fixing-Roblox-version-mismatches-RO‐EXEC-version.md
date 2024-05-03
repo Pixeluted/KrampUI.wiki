@@ -13,7 +13,7 @@ However the main issue for exploiting, is that Krampus is only updated for the L
 
 **Okay but why LIVE build channel?**
 
-Because this channel is the default one, that's really it.
+Because LIVE channel is the default one, that's really it.
 
 **Ok but I'm already on LIVE build channel, so why is this error happening?**
 
