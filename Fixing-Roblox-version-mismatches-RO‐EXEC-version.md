@@ -36,7 +36,7 @@ Double-click it and continue with the installation
 
 This will now install bloxstrap, please wait for it to finish, once it's done, close roblox.
 
-Now navigate to `C:\Users\YOUR_USER\AppData\Local\Bloxstrap` and open `Settings.json`
+Now navigate to `%localappdata%\Bloxstrap` and open `Settings.json`
 
 ![image](https://github.com/Pixeluted/KrampUI/assets/78791776/0da706d9-9f20-4711-ac49-d4e732c145d3)
 
