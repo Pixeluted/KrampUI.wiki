@@ -82,6 +82,7 @@ After all changes, it shoud look like this:
 Now click "Save" and you can use Krampus again!
 
 You will now have to launch roblox with "Play bloxstrap" in windows search or you can normally join any games on web.
+
 ![image](https://github.com/Pixeluted/KrampUI/assets/78791776/fe107f4b-1f7c-4d58-92f3-db722f4be148)
 
 Enjoy!
