@@ -110,7 +110,7 @@ And paste it into the folder we just deleted all files from
 
 And you have successfully downgraded roblox! You should now be able to use krampus again until it updates!
 
-After krampus updates, you can either delete the folder we just pastes files into
+After krampus updates, you can either delete the folder we just pasted files into
 
 Or if you use bloxstrap, you can go into bloxstrap menu -> behaviour -> toggle force roblox reinstallation
 ![image](https://github.com/Pixeluted/KrampUI/assets/78791776/1d12d0bd-c7e7-4dc3-9688-ba77dbf35eb5)
