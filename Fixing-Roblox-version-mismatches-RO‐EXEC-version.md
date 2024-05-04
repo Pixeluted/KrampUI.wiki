@@ -81,6 +81,11 @@ After all changes, it shoud look like this:
 
 Now click "Save" and you can use Krampus again!
 
+If it still doesn't work, then open Bloxstrap Menu again, navigate go "Behaviour" and enable "Force Roblox Reinstallation", click save and try again
+
+![raw](https://github.com/Pixeluted/KrampUI/assets/78791776/b83f11f6-f58d-46fb-8784-c61a5e0045a1)
+
+
 You will now have to launch roblox with "Play bloxstrap" in windows search or you can normally join any games on web.
 
 ![image](https://github.com/Pixeluted/KrampUI/assets/78791776/fe107f4b-1f7c-4d58-92f3-db722f4be148)
